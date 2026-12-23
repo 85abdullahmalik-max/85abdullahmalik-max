@@ -39,3 +39,10 @@ Core CS: data structures & algorithms, OOP, operating systems, databases, comput
 - LinkedIn: https://www.linkedin.com/in/abdullahriazcs
 
 DM me **CHANNEL** with your niche, and I'll tell you honestly how I'd build it.
+
+## Interactive Builds
+
+- **Build 01 — Girls Portfolio** (Netflix-series style): https://girls-portfolio.pages.dev
+- **Build 02 — Abdulrehman Portfolio** (Marvel cinematic style, photography): https://dontaskabdul.pages.dev
+- **Portfolio with AI agent**: https://abdullahriaz.pages.dev
+- **LinkedIn showcase post**: https://www.linkedin.com/feed/update/urn:li:ugcPost:7541599726991949824/
