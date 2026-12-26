@@ -46,3 +46,7 @@ DM me **CHANNEL** with your niche, and I'll tell you honestly how I'd build it.
 - **Build 02 — Abdulrehman Portfolio** (Marvel cinematic style, photography): https://dontaskabdul.pages.dev
 - **Portfolio with AI agent**: https://abdullahriaz.pages.dev
 - **LinkedIn showcase post**: https://www.linkedin.com/feed/update/urn:li:ugcPost:7541599726991949824/
+- **Build 03 — ANIMODE** (anime fashion store): https://animode.pages.dev
+- **Build 04 — VELOCITY** (sneaker store): https://velocity-sneakers.pages.dev
+- **Build 05 — GIRO ENERGY** (energy drink site): https://giro-energy.pages.dev
+- **Build 06 — UNIQ BURGER** (restaurant site): https://uniq-burger.pages.dev
